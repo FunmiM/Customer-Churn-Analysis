@@ -78,6 +78,3 @@ Next, categorical variables such as contract type and service subscriptions were
 Feature scaling was applied to prevent variables with large values from dominating the model. A Logistic Regression model was first trained as a baseline to estimate the probability of customer churn. Afterwards, a Random Forest model was used to capture more complex patterns in customer behavior.
 
 Model performance was evaluated using confusion matrices, precision, recall, and ROC-AUC scores, with particular focus on recall for churned customers. Finally, predicted churn values were compared with actual churn outcomes to understand where the model performed well and where it struggled.
-
-# Customer Churn Analysis Using Telco Dataset
-
